@@ -1,0 +1,65 @@
+/* Fonts */
+
+@font-face {
+  font-family: "karla";
+  src: url("./fonts/Karla-VariableFont_wght.ttf");
+}
+
+@font-face {
+  font-family: "cormorant";
+  src: url("./fonts/CormorantGaramond-VariableFont_wght.ttf");
+}
+
+/* Base styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #f3efe7;
+  font-family: "karla", sans-serif;
+}
+
+.wrapper {
+  width: 100%;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: "cormorant", serif;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+li {
+  list-style: none;
+}
+
+/* Header Styles */
+header {
+  height: 70px;
+}
+
+/* Main Styles */
+main {
+  background-color: #23d034;
+  flex-grow: 1;
+}
+
+/* Footer Styles */
+footer {
+  background-color: #45161d;
+  height: 310px;
+}
